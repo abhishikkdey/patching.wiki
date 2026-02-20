@@ -43,4 +43,10 @@ total 3023380
 
 [root@localhost sf_patch]# unzip p33859214_190000_Linux-x86-64.zip -d /u01/app/oracle/product/19.0.0/dbhome_1
 
+# make a copy of current patch to bkp_Opatch
+
+'mv OPatch bkp_Opatch'
+
+[oracle@localhost dbhome_1]$ ls -ltr|grep bkp_Opatch
+drwxrwxr-x. 14 oracle oinstall       4096 Feb  7 21:34 bkp_Opatch
 
