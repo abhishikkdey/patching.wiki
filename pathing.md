@@ -30,4 +30,14 @@ OPatch succeeded.
 
 <img width="700" height="471" alt="image" src="https://github.com/user-attachments/assets/9f765c49-12c3-4e23-8b92-73687c50d4b7" />
 
+# unzip the patch to dbhome location
+
+[root@localhost ~]# cd /media/sf_patch
+[root@localhost sf_patch]# ls
+p33859214_190000_Linux-x86-64.zip  p6880880_190000_Linux-x86-64.zip
+[root@localhost sf_patch]# ll
+total 3023380
+-rwxrwx---. 1 root vboxsf 2971825968 Feb 19 21:59 p33859214_190000_Linux-x86-64.zip
+-rwxrwx---. 1 root vboxsf  124109254 Feb 19 21:20 p6880880_190000_Linux-x86-64.zip
+[root@localhost sf_patch]# unzip p33859214_190000_Linux-x86-64.zip -d /u01/app/oracle/product/19.0.0/dbhome_1
 
