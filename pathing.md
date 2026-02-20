@@ -50,3 +50,9 @@ total 3023380
 [oracle@localhost dbhome_1]$ ls -ltr|grep bkp_Opatch
 drwxrwxr-x. 14 oracle oinstall       4096 Feb  7 21:34 bkp_Opatch
 
+#unzip the utility tools under dbhome loation
+
+'unzip p6880880_190000_Linux-x86-64.zip -d/u01/app/oracle/product/19.0.0/dbhome_1'
+
+
+
