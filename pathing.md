@@ -54,5 +54,34 @@ drwxrwxr-x. 14 oracle oinstall       4096 Feb  7 21:34 bkp_Opatch
 
 'unzip p6880880_190000_Linux-x86-64.zip -d/u01/app/oracle/product/19.0.0/dbhome_1'
 
+# change the ownership and permissio
+
+<img width="736" height="79" alt="image" src="https://github.com/user-attachments/assets/6f7c0093-46b4-49c9-800f-14e7ec763277" />
+
+
+[oracle@localhost dbhome_1]$ cd OPatch/
+
+
+[oracle@localhost OPatch]$ ls -l
+total 168
+drwxrwxr-x.  7 oracle oinstall    83 Apr 13  2022 auto
+drwxrwxr-x.  2 oracle oinstall    31 Apr 13  2022 config
+-rwxrwxr-x.  1 oracle oinstall   589 Apr 13  2022 datapatch
+-rwxrwxr-x.  1 oracle oinstall   627 Apr 13  2022 datapatch.bat
+drwxrwxr-x.  2 oracle oinstall    90 Apr 13  2022 docs
+-rwxrwxr-x.  1 oracle oinstall 23550 Apr 13  2022 emdpatch.pl
+drwxrwxr-x.  2 oracle oinstall  4096 Apr 13  2022 jlib
+drwxrwxr-x.  6 oracle oinstall  4096 Mar 23  2022 jre
+drwxrwxr-x.  8 oracle oinstall  4096 Apr 13  2022 modules
+drwxrwxr-x.  5 oracle oinstall    58 Apr 13  2022 ocm
+**-rwxrwxr-x.  1 oracle oinstall 49873 Apr 13  2022 opatch**
+drwxrwxr-x. 15 oracle oinstall  4096 Apr 13  2022 OPatch
+
+
+# check the version of opatch
+
+'./opatch version'
+
+<img width="417" height="93" alt="image" src="https://github.com/user-attachments/assets/3bd67d1f-fc9e-4172-9e00-58f4feeb5604" />
 
 
