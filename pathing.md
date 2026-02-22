@@ -74,7 +74,7 @@ drwxrwxr-x.  2 oracle oinstall  4096 Apr 13  2022 jlib
 drwxrwxr-x.  6 oracle oinstall  4096 Mar 23  2022 jre
 drwxrwxr-x.  8 oracle oinstall  4096 Apr 13  2022 modules
 drwxrwxr-x.  5 oracle oinstall    58 Apr 13  2022 ocm
-**-rwxrwxr-x.  1 oracle oinstall 49873 Apr 13  2022 opatch**
+****-rwxrwxr-x.  1 oracle oinstall 49873 Apr 13  2022 opatch****
 drwxrwxr-x. 15 oracle oinstall  4096 Apr 13  2022 OPatch
 
 
@@ -88,6 +88,8 @@ drwxrwxr-x. 15 oracle oinstall  4096 Apr 13  2022 OPatch
 
 
 # prerequisite
+
+
 
 
 
