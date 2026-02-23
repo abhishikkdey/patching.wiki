@@ -92,6 +92,8 @@ drwxrwxr-x. 15 oracle oinstall  4096 Apr 13  2022 OPatch
 
 #read readme.html file 'firefox README.html &'
 
+#change the ownership and the permission
+
 
 <img width="586" height="136" alt="image" src="https://github.com/user-attachments/assets/b5eced79-7a1d-4d07-a812-39b3407ea4dd" />
 
