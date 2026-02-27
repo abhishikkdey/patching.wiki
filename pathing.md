@@ -97,6 +97,9 @@ drwxrwxr-x. 15 oracle oinstall  4096 Apr 13  2022 OPatch
 
 
 
+
+
+
 <img width="297" height="410" alt="image" src="https://github.com/user-attachments/assets/06194c3e-3ce5-417d-a6bf-5a0658298c21" />
 
 
