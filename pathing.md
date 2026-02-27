@@ -105,8 +105,14 @@ drwxrwxr-x. 15 oracle oinstall  4096 Apr 13  2022 OPatch
 
 'backup database plus archivelog;'
 
+
+
 <img width="843" height="379" alt="image" src="https://github.com/user-attachments/assets/436b8361-42c9-472c-bd18-9f44681e3330" />
 
+
+# shutdown database
+
+'shutdown immediate;'
 
 # prerequisite 
 
