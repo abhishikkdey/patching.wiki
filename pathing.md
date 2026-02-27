@@ -95,9 +95,13 @@ drwxrwxr-x. 15 oracle oinstall  4096 Apr 13  2022 OPatch
 
 <img width="586" height="136" alt="image" src="https://github.com/user-attachments/assets/b5eced79-7a1d-4d07-a812-39b3407ea4dd" />
 
+
+
 <img width="297" height="410" alt="image" src="https://github.com/user-attachments/assets/06194c3e-3ce5-417d-a6bf-5a0658298c21" />
 
+
 # backup database
+
 
 'backup database plus archivelog;'
 
