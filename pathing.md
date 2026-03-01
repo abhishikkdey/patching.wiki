@@ -125,6 +125,29 @@ drwxrwxr-x. 15 oracle oinstall  4096 Apr 13  2022 OPatch
 <img width="1357" height="402" alt="image" src="https://github.com/user-attachments/assets/64d33da3-a3ed-469c-ab90-177d720b0629" />
 
 
+# creating a script file
+
+'/tmp/patch_list_dbhome.txt'
+
+'vi /tmp/patch_list_dbhome.txt'
+
+
+<img width="621" height="79" alt="image" src="https://github.com/user-attachments/assets/dc8543d6-2b0e-443d-acf0-78636bb7cb2c" />
+
+# changing the permission
+
+# check the database status
+
+<img width="736" height="76" alt="image" src="https://github.com/user-attachments/assets/c544f8e1-7635-4a88-8c7e-387d0fef08dc" />
+
+# check listener
+
+<img width="1191" height="105" alt="image" src="https://github.com/user-attachments/assets/92dc4027-d1c7-492d-a815-7d92e309971b" />
+
+# check database status
+
+data base shutdown
+
 # system check
 
 
