@@ -150,6 +150,10 @@ data base shutdown
 
 # system check
 
+<img width="1332" height="424" alt="image" src="https://github.com/user-attachments/assets/2dc04adb-9e77-40be-8b17-d1f84cca8d42" />
+
+
+
 
 
 
