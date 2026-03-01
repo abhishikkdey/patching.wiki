@@ -154,6 +154,12 @@ data base shutdown
 
 # apply patch
 
+'/u01/app/oracle/product/19.0.0/dbhome_1/OPatch/opatch apply /u01/app/oracle/product/19.0.0/dbhome_1/33859214/33803476/33806152'
+
+
+<img width="1350" height="348" alt="image" src="https://github.com/user-attachments/assets/28f0a8d7-dbf3-4af9-b4d9-723e81277c0e" />
+
+
 
 
 
