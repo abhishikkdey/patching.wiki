@@ -163,6 +163,11 @@ data base shutdown
 <img width="1117" height="113" alt="image" src="https://github.com/user-attachments/assets/544de58d-c76d-4405-b788-6247bbebae43" />
 
 
+# start the database preceded by setting up the enviroment
+
+
+
+
 
 
 
