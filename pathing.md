@@ -166,6 +166,40 @@ data base shutdown
 # start the database preceded by setting up the enviroment
 
 
+# ./datapatch –verbose
+
+
+<img width="820" height="475" alt="image" src="https://github.com/user-attachments/assets/58c0b007-3aba-4265-843a-763bc4541fd2" />
+
+
+<img width="1264" height="424" alt="image" src="https://github.com/user-attachments/assets/b448cd2b-e4b7-4fe5-b0f0-eb0072269f5a" />
+
+# 'select count(*) from all_objects where status ='VALID';'
+
+
+<img width="700" height="295" alt="image" src="https://github.com/user-attachments/assets/5d0a25dd-c902-40e0-820a-603f84b72ee5" />
+
+
+# 'select count(*) from all_objects where status ='VALID' group by owner;'
+
+
+# run script for valid object
+
+'@?/rdbms/admin/utlrp.sql'
+
+
+<img width="822" height="387" alt="image" src="https://github.com/user-attachments/assets/d0981d66-7220-4c13-9b7a-69ebdacc3e13" />
+
+
+<img width="603" height="143" alt="image" src="https://github.com/user-attachments/assets/8ce8bfbc-a148-45d1-965d-e6c93d9a39e5" />
+
+
+# checking invalid objects
+
+
+<img width="599" height="112" alt="image" src="https://github.com/user-attachments/assets/6cdf56eb-7a63-47db-9210-d63f541fca8e" />
+
+
 
 
 
