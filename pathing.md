@@ -200,6 +200,11 @@ data base shutdown
 <img width="599" height="112" alt="image" src="https://github.com/user-attachments/assets/6cdf56eb-7a63-47db-9210-d63f541fca8e" />
 
 
+<img width="1313" height="460" alt="image" src="https://github.com/user-attachments/assets/87301547-5b87-4ae8-9e2b-df19b9386cee" />
+
+# 'select * from dba_registry_history order by action_time desc ;'
+
+
 
 
 
